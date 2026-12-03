@@ -1,0 +1,17 @@
+[package]
+name = "winperf"
+version = "0.1.0"
+edition = "2024"
+authors = ["rishalsha <rishal.p786@gmail.com>"]
+description = "A Windows Task Manager Performance tab TUI for Linux built with Ratatui"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/rishalsha/winperf"
+homepage = "https://github.com/rishalsha/winperf"
+keywords = ["tui", "task-manager", "system-monitor", "performance", "linux"]
+categories = ["command-line-utilities", "visualization"]
+
+[dependencies]
+crossterm = "0.28"
+libc = "0.2"
+ratatui = "0.29"
